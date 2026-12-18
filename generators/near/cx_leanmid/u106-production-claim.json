@@ -1,0 +1,22 @@
+{
+  "status": "CLAIMED",
+  "classification": "CERTIFIED U106 production ownership; no new proof yet",
+  "timestamp": "2026-12-12T14:48:48.246461-08:00",
+  "owner": "cx_leanmid",
+  "fields": [
+    "U106_0",
+    "U106_1"
+  ],
+  "fresh_sources": [
+    "F77",
+    "F130"
+  ],
+  "source_coordination": "F130 exclusive; F77 released by near for first arriving source phase, recheck before emission",
+  "predecessor": "h38-final-round4.json",
+  "initial_pilot": 818,
+  "first_full_sheet": 2,
+  "source_warmup": [
+    "F77"
+  ],
+  "source_phase_recheck": "2026-12-12T14:58:42.549061-08:00"
+}

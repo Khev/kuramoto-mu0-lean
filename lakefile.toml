@@ -1,0 +1,39 @@
+name = "kuramoto"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Final", "FinalB"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Kuramoto"
+
+[[lean_lib]]
+name = "LeanBench"
+
+[[lean_lib]]
+name = "LeanFar"
+
+[[lean_lib]]
+name = "HighFar"
+
+[[lean_lib]]
+name = "LowFar"
+
+[[lean_lib]]
+name = "Assembly"
+
+[[lean_lib]]
+name = "Final"
+
+[[lean_lib]]
+name = "FinalB"

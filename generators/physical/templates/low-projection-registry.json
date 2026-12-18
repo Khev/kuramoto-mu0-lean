@@ -1,0 +1,275 @@
+{
+  "label": "CERTIFIED",
+  "projections": {
+    "PL00C00S00": {
+      "id": "PL00C00S00",
+      "band": 0,
+      "component": 0,
+      "index": 0,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S00"
+    },
+    "PL00C00S01": {
+      "id": "PL00C00S01",
+      "band": 0,
+      "component": 0,
+      "index": 1,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S01"
+    },
+    "PL00C00S02": {
+      "id": "PL00C00S02",
+      "band": 0,
+      "component": 0,
+      "index": 2,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S02"
+    },
+    "PL00C00S03": {
+      "id": "PL00C00S03",
+      "band": 0,
+      "component": 0,
+      "index": 3,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S03"
+    },
+    "PL00C00S04": {
+      "id": "PL00C00S04",
+      "band": 0,
+      "component": 0,
+      "index": 4,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S04"
+    },
+    "PL00C00S05": {
+      "id": "PL00C00S05",
+      "band": 0,
+      "component": 0,
+      "index": 5,
+      "record": "17_100_24_125/record.json",
+      "record_sha256": "2ee6381b9407d6c82852c9200f54d2ed6354a9ebda7fde7060af9525750cbc88",
+      "arithmetic": "HighFar.Caps.PL00C00S05"
+    },
+    "PL01C00S00": {
+      "id": "PL01C00S00",
+      "band": 1,
+      "component": 0,
+      "index": 0,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S00"
+    },
+    "PL01C00S01": {
+      "id": "PL01C00S01",
+      "band": 1,
+      "component": 0,
+      "index": 1,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S01"
+    },
+    "PL01C00S02": {
+      "id": "PL01C00S02",
+      "band": 1,
+      "component": 0,
+      "index": 2,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S02"
+    },
+    "PL01C00S03": {
+      "id": "PL01C00S03",
+      "band": 1,
+      "component": 0,
+      "index": 3,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S03"
+    },
+    "PL01C00S04": {
+      "id": "PL01C00S04",
+      "band": 1,
+      "component": 0,
+      "index": 4,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S04"
+    },
+    "PL01C00S05": {
+      "id": "PL01C00S05",
+      "band": 1,
+      "component": 0,
+      "index": 5,
+      "record": "24_125_43_200/record.json",
+      "record_sha256": "5d1f2b4154b8f65cb0b4557d37c57fc5076aac1a06e121408e3b71c05595ad8d",
+      "arithmetic": "HighFar.Caps.PL01C00S05"
+    },
+    "PL02C00S00": {
+      "id": "PL02C00S00",
+      "band": 2,
+      "component": 0,
+      "index": 0,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S00"
+    },
+    "PL02C00S01": {
+      "id": "PL02C00S01",
+      "band": 2,
+      "component": 0,
+      "index": 1,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S01"
+    },
+    "PL02C00S02": {
+      "id": "PL02C00S02",
+      "band": 2,
+      "component": 0,
+      "index": 2,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S02"
+    },
+    "PL02C00S03": {
+      "id": "PL02C00S03",
+      "band": 2,
+      "component": 0,
+      "index": 3,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S03"
+    },
+    "PL02C00S04": {
+      "id": "PL02C00S04",
+      "band": 2,
+      "component": 0,
+      "index": 4,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S04"
+    },
+    "PL02C00S05": {
+      "id": "PL02C00S05",
+      "band": 2,
+      "component": 0,
+      "index": 5,
+      "record": "43_200_6_25/record.json",
+      "record_sha256": "60a77f0fb38a91dd9f16995f6ece8b7a52b417f4e8ab6320fb4c803bdaeb9d8a",
+      "arithmetic": "HighFar.Caps.PL02C00S05"
+    },
+    "PL03C00S00": {
+      "id": "PL03C00S00",
+      "band": 3,
+      "component": 0,
+      "index": 0,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S00"
+    },
+    "PL03C00S01": {
+      "id": "PL03C00S01",
+      "band": 3,
+      "component": 0,
+      "index": 1,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S01"
+    },
+    "PL03C00S02": {
+      "id": "PL03C00S02",
+      "band": 3,
+      "component": 0,
+      "index": 2,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S02"
+    },
+    "PL03C00S03": {
+      "id": "PL03C00S03",
+      "band": 3,
+      "component": 0,
+      "index": 3,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S03"
+    },
+    "PL03C00S04": {
+      "id": "PL03C00S04",
+      "band": 3,
+      "component": 0,
+      "index": 4,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S04"
+    },
+    "PL03C00S05": {
+      "id": "PL03C00S05",
+      "band": 3,
+      "component": 0,
+      "index": 5,
+      "record": "6_25_67_250/record.json",
+      "record_sha256": "0a2aa3e5dba8a60005046eeaf72674aa22dbdf98fbae4b1eb4d9caaa58f60073",
+      "arithmetic": "HighFar.Caps.PL03C00S05"
+    },
+    "PL04C00S00": {
+      "id": "PL04C00S00",
+      "band": 4,
+      "component": 0,
+      "index": 0,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S00"
+    },
+    "PL04C00S01": {
+      "id": "PL04C00S01",
+      "band": 4,
+      "component": 0,
+      "index": 1,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S01"
+    },
+    "PL04C00S02": {
+      "id": "PL04C00S02",
+      "band": 4,
+      "component": 0,
+      "index": 2,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S02"
+    },
+    "PL04C00S03": {
+      "id": "PL04C00S03",
+      "band": 4,
+      "component": 0,
+      "index": 3,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S03"
+    },
+    "PL04C00S04": {
+      "id": "PL04C00S04",
+      "band": 4,
+      "component": 0,
+      "index": 4,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S04"
+    },
+    "PL04C00S05": {
+      "id": "PL04C00S05",
+      "band": 4,
+      "component": 0,
+      "index": 5,
+      "record": "67_250_3_10/record.json",
+      "record_sha256": "bd6d175c4bfcfef944ae52784ba6b39ba6bb3379a65aa5a6a29606ac8a0de6a5",
+      "arithmetic": "HighFar.Caps.PL04C00S05"
+    }
+  }
+}

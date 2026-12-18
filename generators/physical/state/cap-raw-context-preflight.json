@@ -1,0 +1,11 @@
+{
+  "label": "PROVED / CERTIFIED",
+  "scope": "accepted foreign raw facts in preserved LOW context; no LOW projection/band acceptance",
+  "raw_classes": 221,
+  "body_type_roots": 2,
+  "strict_missing_constants": true,
+  "input_receipt_sha256": "671fde508fdc40d8e2601dd59096acda65aceadcacdbe09885291f7573f2cdf1",
+  "audit_log_sha256": "7f525a47086cccce4b7bcd5853dcd91aa1c8a3f14e9eba13812c80d72f4649ad",
+  "replay_log_sha256": "997d10ae100b108c00cb0642c65a279ec8f21cae793a124149714b07f976f460",
+  "time": "2026-12-12 14:47:24"
+}

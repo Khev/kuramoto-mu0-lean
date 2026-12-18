@@ -1,0 +1,219 @@
+{
+  "label": "PROVED / CERTIFIED / NUMERICAL",
+  "scope": "same-data eight-Gram LOW prototype and actual cross-box raw witness; production unchanged",
+  "roots": 10,
+  "modules": 2,
+  "records": {
+    "RawReuseProbe.Batch060": {
+      "build": {
+        "receipt": {
+          "module": "RawReuseProbe.Batch060",
+          "phase": "build",
+          "rc": 0,
+          "wall": 66.34226850199047,
+          "source_sha256": "00a7e3f6ae1cf64ac29dcb4d8dc777814b73aae5d62a3aa202b10de408c8755d",
+          "olean_sha256": "30356b8b270b4861779f66b5582309708a98a2a740e0a5c4ab3bdd1e7835ae8d",
+          "dependencies": {
+            "LeanFar.Frozen.LowB04L00.PhysicalGramBatch060": {
+              "source": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+              "artifact": "528e1cf9d92436bb98f84e82aff7987a8b8c67f4c312434bd4ae17dcd117cb2e"
+            },
+            "LeanFar.RawGramReuse": {
+              "source": "eebfc5e12cacb6b1f4c9242f56b9c13c05e24d56bdd2fd8f05fd39b228d0388c",
+              "artifact": "d535607107f2cd51226e33283f7b5551ef43790e18dad8ca5b6e050367ee52e8"
+            },
+            "LeanFar.PhysicalTriangular": {
+              "source": "f30a74f65e31b821e5a848c3bbee68ea10684da12f552464a9715c33ad3bdcb3",
+              "artifact": "6ac22a6cb77ed7ae69e2b21a933102218922ba7a13a150871c84d7588b11c305"
+            },
+            "LeanFar.Frozen.LowB04L00.Coordinates": {
+              "source": "172675d9a3023411b85e90a160a8da765f5764bb52d2218808ed62fc6ba35a34",
+              "artifact": "1a0c74ff04e25a8706046ca5a699d6e83c5c7019e7bb27b0f33d71d66b47f343"
+            },
+            "LowFar.B04L00.DecompBatch007": {
+              "source": "18c88c911b85ab72bbc6c8acf202ffc25a421c726520a1fbf4847ba0203c155e",
+              "artifact": "2c9003a144f66109b6b2d6a3e1cbd2f75268b79a5ccc4cf5e0487640ceb35572"
+            },
+            "LeanFar.CachedPackets": {
+              "source": "3f1c2c84b92b83342f2e7f6c07d5a11299903e57a16a2ede2b3f94a63caad0d1",
+              "artifact": "f6342444ef52f94278430c96db62e4c90ef7e2d9d5dd5215c2b164e7d33ca7af"
+            },
+            "LeanFar.Frozen.LowB04L00.TransportCache": {
+              "source": "03cc31d6e397c8d298bc8c19efd7ca624512632cbd1cbce59344b36d1290c2f9",
+              "artifact": "c124691515cead712af669e62cddd9de73049f67b56298c9dd7e7e8c2d29a9da"
+            }
+          }
+        },
+        "timings": {
+          "cpu_seconds": 65.57,
+          "peak_rss_kib": 9159188.0
+        }
+      },
+      "replay": {
+        "receipt": {
+          "module": "RawReuseProbe.Batch060",
+          "phase": "replay",
+          "rc": 0,
+          "wall": 66.3353777960292,
+          "source_sha256": "00a7e3f6ae1cf64ac29dcb4d8dc777814b73aae5d62a3aa202b10de408c8755d",
+          "olean_sha256": "30356b8b270b4861779f66b5582309708a98a2a740e0a5c4ab3bdd1e7835ae8d",
+          "dependencies": {
+            "LeanFar.Frozen.LowB04L00.PhysicalGramBatch060": {
+              "source": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+              "artifact": "528e1cf9d92436bb98f84e82aff7987a8b8c67f4c312434bd4ae17dcd117cb2e"
+            },
+            "LeanFar.RawGramReuse": {
+              "source": "eebfc5e12cacb6b1f4c9242f56b9c13c05e24d56bdd2fd8f05fd39b228d0388c",
+              "artifact": "d535607107f2cd51226e33283f7b5551ef43790e18dad8ca5b6e050367ee52e8"
+            },
+            "LeanFar.PhysicalTriangular": {
+              "source": "f30a74f65e31b821e5a848c3bbee68ea10684da12f552464a9715c33ad3bdcb3",
+              "artifact": "6ac22a6cb77ed7ae69e2b21a933102218922ba7a13a150871c84d7588b11c305"
+            },
+            "LeanFar.Frozen.LowB04L00.Coordinates": {
+              "source": "172675d9a3023411b85e90a160a8da765f5764bb52d2218808ed62fc6ba35a34",
+              "artifact": "1a0c74ff04e25a8706046ca5a699d6e83c5c7019e7bb27b0f33d71d66b47f343"
+            },
+            "LowFar.B04L00.DecompBatch007": {
+              "source": "18c88c911b85ab72bbc6c8acf202ffc25a421c726520a1fbf4847ba0203c155e",
+              "artifact": "2c9003a144f66109b6b2d6a3e1cbd2f75268b79a5ccc4cf5e0487640ceb35572"
+            },
+            "LeanFar.CachedPackets": {
+              "source": "3f1c2c84b92b83342f2e7f6c07d5a11299903e57a16a2ede2b3f94a63caad0d1",
+              "artifact": "f6342444ef52f94278430c96db62e4c90ef7e2d9d5dd5215c2b164e7d33ca7af"
+            },
+            "LeanFar.Frozen.LowB04L00.TransportCache": {
+              "source": "03cc31d6e397c8d298bc8c19efd7ca624512632cbd1cbce59344b36d1290c2f9",
+              "artifact": "c124691515cead712af669e62cddd9de73049f67b56298c9dd7e7e8c2d29a9da"
+            }
+          }
+        },
+        "timings": {
+          "cpu_seconds": 66.28999999999999,
+          "peak_rss_kib": 8678720.0
+        }
+      }
+    },
+    "RawReuseProbe.CrossBox480": {
+      "build": {
+        "receipt": {
+          "module": "RawReuseProbe.CrossBox480",
+          "phase": "build",
+          "rc": 0,
+          "wall": 4.0310140529763885,
+          "source_sha256": "452e79daf51a67ed6efd4edda8f2d079b5374fd107f4482d018abc0f4ef16eb1",
+          "olean_sha256": "cc29e085de19d2a8254a328473dacbecabee094ef24c6a7606dd7c30446904ea",
+          "dependencies": {
+            "LeanFar.Frozen.LowB04L00.PhysicalGramBatch060": {
+              "source": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+              "artifact": "528e1cf9d92436bb98f84e82aff7987a8b8c67f4c312434bd4ae17dcd117cb2e"
+            },
+            "LeanFar.RawGramReuse": {
+              "source": "eebfc5e12cacb6b1f4c9242f56b9c13c05e24d56bdd2fd8f05fd39b228d0388c",
+              "artifact": "d535607107f2cd51226e33283f7b5551ef43790e18dad8ca5b6e050367ee52e8"
+            },
+            "LeanFar.PhysicalTriangular": {
+              "source": "f30a74f65e31b821e5a848c3bbee68ea10684da12f552464a9715c33ad3bdcb3",
+              "artifact": "6ac22a6cb77ed7ae69e2b21a933102218922ba7a13a150871c84d7588b11c305"
+            },
+            "LeanFar.Frozen.LowB04L01.Coordinates": {
+              "source": "f1c2f0c08db34f4206175d02477cada196d2d6a3e56737398083dc78a80eb6d0",
+              "artifact": "cccac58521907cbbe9a1065271969fef15d60c701349418ff7a48379cca42900"
+            },
+            "LowFar.B04L01.DecompBatch007": {
+              "source": "31e41e853f63341532868dff202c09b9bc59b2352c17fe9a971a821b6ae4f66b",
+              "artifact": "ea7d866b6b9e922fc9ca266f66d1af6636646373ba0ba8e69b0ae3e9959172d1"
+            },
+            "LeanFar.CachedPackets": {
+              "source": "3f1c2c84b92b83342f2e7f6c07d5a11299903e57a16a2ede2b3f94a63caad0d1",
+              "artifact": "f6342444ef52f94278430c96db62e4c90ef7e2d9d5dd5215c2b164e7d33ca7af"
+            },
+            "LeanFar.Frozen.LowB04L01.TransportCache": {
+              "source": "3a36b65e068d678b9166777de57fe57791cdc3f2a577ad4c1c7050de09c77926",
+              "artifact": "008aa9793533039d430306a7f00fbf8b4d2e7eb58b2eac0ca712490327e22b57"
+            }
+          }
+        },
+        "timings": {
+          "cpu_seconds": 4.02,
+          "peak_rss_kib": 7219416.0
+        }
+      },
+      "replay": {
+        "receipt": {
+          "module": "RawReuseProbe.CrossBox480",
+          "phase": "replay",
+          "rc": 0,
+          "wall": 7.107269909989554,
+          "source_sha256": "452e79daf51a67ed6efd4edda8f2d079b5374fd107f4482d018abc0f4ef16eb1",
+          "olean_sha256": "cc29e085de19d2a8254a328473dacbecabee094ef24c6a7606dd7c30446904ea",
+          "dependencies": {
+            "LeanFar.Frozen.LowB04L00.PhysicalGramBatch060": {
+              "source": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+              "artifact": "528e1cf9d92436bb98f84e82aff7987a8b8c67f4c312434bd4ae17dcd117cb2e"
+            },
+            "LeanFar.RawGramReuse": {
+              "source": "eebfc5e12cacb6b1f4c9242f56b9c13c05e24d56bdd2fd8f05fd39b228d0388c",
+              "artifact": "d535607107f2cd51226e33283f7b5551ef43790e18dad8ca5b6e050367ee52e8"
+            },
+            "LeanFar.PhysicalTriangular": {
+              "source": "f30a74f65e31b821e5a848c3bbee68ea10684da12f552464a9715c33ad3bdcb3",
+              "artifact": "6ac22a6cb77ed7ae69e2b21a933102218922ba7a13a150871c84d7588b11c305"
+            },
+            "LeanFar.Frozen.LowB04L01.Coordinates": {
+              "source": "f1c2f0c08db34f4206175d02477cada196d2d6a3e56737398083dc78a80eb6d0",
+              "artifact": "cccac58521907cbbe9a1065271969fef15d60c701349418ff7a48379cca42900"
+            },
+            "LowFar.B04L01.DecompBatch007": {
+              "source": "31e41e853f63341532868dff202c09b9bc59b2352c17fe9a971a821b6ae4f66b",
+              "artifact": "ea7d866b6b9e922fc9ca266f66d1af6636646373ba0ba8e69b0ae3e9959172d1"
+            },
+            "LeanFar.CachedPackets": {
+              "source": "3f1c2c84b92b83342f2e7f6c07d5a11299903e57a16a2ede2b3f94a63caad0d1",
+              "artifact": "f6342444ef52f94278430c96db62e4c90ef7e2d9d5dd5215c2b164e7d33ca7af"
+            },
+            "LeanFar.Frozen.LowB04L01.TransportCache": {
+              "source": "3a36b65e068d678b9166777de57fe57791cdc3f2a577ad4c1c7050de09c77926",
+              "artifact": "008aa9793533039d430306a7f00fbf8b4d2e7eb58b2eac0ca712490327e22b57"
+            }
+          }
+        },
+        "timings": {
+          "cpu_seconds": 7.07,
+          "peak_rss_kib": 6741852.0
+        }
+      }
+    }
+  },
+  "baseline": {
+    "build": {
+      "cpu_seconds": 730.6700000000001,
+      "peak_rss_kib": 19191876.0
+    }
+  },
+  "baseline_source_sha256": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+  "transformations": [
+    {
+      "module": "RawReuseProbe.Batch060",
+      "original_shadow_sha256": "0b563cc0e793979bc9d89b612e6a1254540b7cebaef01c3dbd0982d7acb68e1e",
+      "current_sha256": "00a7e3f6ae1cf64ac29dcb4d8dc777814b73aae5d62a3aa202b10de408c8755d",
+      "reverse_source_identical": true,
+      "exact_recipe_data_alias_values": true
+    },
+    {
+      "module": "RawReuseProbe.CrossBox480",
+      "original_shadow_sha256": "7ae286a0ac4e67d3db089428cc738c486f22e3cd794909a7ad965b8854ddf5e9",
+      "current_sha256": "452e79daf51a67ed6efd4edda8f2d079b5374fd107f4482d018abc0f4ef16eb1",
+      "reverse_source_identical": true,
+      "exact_recipe_data_alias_values": true
+    }
+  ],
+  "time": "2026-12-12 13:40:11",
+  "audit_log_sha256": "74c4be3399aaac4e2ce0de3f1bc189702fde8dd9403a19348105d43de873eef2",
+  "replay_log_sha256": "4d43d8dfb8d72aad81c4f82c28ac3dd73fccc1fab270f50c078c5535d37f332c",
+  "queue": "1212-133631-34",
+  "queue_wait_exit": 0,
+  "queue_wait_output": "0",
+  "queue_receipt_sha256": "0ec4a53473e41a247ad6fc37622eff66da89fc7c2cef1a23579833ed03cdf777",
+  "all_replay_sidecars_match": true
+}

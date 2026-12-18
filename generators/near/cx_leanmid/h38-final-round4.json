@@ -1,0 +1,119 @@
+{
+  "status": 0,
+  "key": "H38",
+  "cores": 5,
+  "requested_cores": 6,
+  "build_method": "direct Lean with pinned immutable inputs",
+  "axiom_reports": 141,
+  "replay_passed": 15,
+  "replay_failed": 0,
+  "replays": [
+    {
+      "module": "Kuramoto.Middle.H38Geometry",
+      "status": 0,
+      "wall": 6.125635484990198,
+      "ok": true,
+      "olean_sha256": "fcf713bc2f3ddecd46427b1974de9a71902dfff9805ca84abdf0c3f70b47c5fc"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Data.C0",
+      "status": 0,
+      "wall": 191.862259410962,
+      "ok": true,
+      "olean_sha256": "9fc57f1c9950b48511b10b8598583ca42e9473e05118f911d61f40b0482a3b80"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Data.C211",
+      "status": 0,
+      "wall": 43.743855401990004,
+      "ok": true,
+      "olean_sha256": "e2a7e2c930ed8e1a165217f76958968f4d5d52d7dd16ce2238095e36830061f2"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Leaves.C0",
+      "status": 0,
+      "wall": 6.387824152014218,
+      "ok": true,
+      "olean_sha256": "895470bc443f9c2efbcfc633e1c53515f04d992665796375be2cec6973d225fa"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Leaves.C211",
+      "status": 0,
+      "wall": 7.719265107007232,
+      "ok": true,
+      "olean_sha256": "ecaab51274a0daa89ac3d71c03218d9e3922f61456a59928c496bbd03f4b09f6"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Sources",
+      "status": 0,
+      "wall": 9.092986217001453,
+      "ok": true,
+      "olean_sha256": "3311d8f23c68b50b1effc42420ddf856ed2c98c7b21f930f16439fcd4689a245"
+    },
+    {
+      "module": "Kuramoto.Middle.H38",
+      "status": 0,
+      "wall": 10.585342600010335,
+      "ok": true,
+      "olean_sha256": "628bf7ba0f94d21cad3f0f7e18345f217964c2e9fc452db5f517627eb572311f"
+    },
+    {
+      "module": "Kuramoto.Middle.H38Remaining",
+      "status": 0,
+      "wall": 14.26574827102013,
+      "ok": true,
+      "olean_sha256": "9f8715ee287e56c516369efe71ea1c67c182609421c1641fe19b564b9b2d4c22"
+    },
+    {
+      "module": "Kuramoto.Middle.Round4H38",
+      "status": 0,
+      "wall": 12.730013119988143,
+      "ok": true,
+      "olean_sha256": "488552f07e8be222afef2e779eb5fee202aaf81eae82dee75f0c3420d2dbb5d3"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F105.Matches",
+      "status": 0,
+      "wall": 161.78312208800344,
+      "ok": true,
+      "olean_sha256": "c80bc9b0e8d59e28c6ef1b3f9e2a227b589c9b06002ad2992949a095f6f677e9"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F105.Part0",
+      "status": 0,
+      "wall": 63.03913198498776,
+      "ok": true,
+      "olean_sha256": "337809970e11540414168381b47721421658e1513d2722b203eb1b8ce9550f49"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F105.Complete",
+      "status": 0,
+      "wall": 7.0769718929659575,
+      "ok": true,
+      "olean_sha256": "1cf8224d664a14a0f1d3e2648e3c28776eecd6cd438a6707b0139e8d78d14970"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F69.Matches",
+      "status": 0,
+      "wall": 179.16308352799388,
+      "ok": true,
+      "olean_sha256": "578a68e6f0fff56b3fd2b9e9738f51702f6664ed1d633c9d4270d00e0d42fa14"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F69.Part0",
+      "status": 0,
+      "wall": 180.37571881199256,
+      "ok": true,
+      "olean_sha256": "158d7411629060cbb2087d107ec471d6f815c17d8d817019725160d023eb4580"
+    },
+    {
+      "module": "Kuramoto.Envelope.H38.F69.Complete",
+      "status": 0,
+      "wall": 6.644339543010574,
+      "ok": true,
+      "olean_sha256": "188cff10a1ecae2dc392741bd8a79e5a8280162e444c0cd34136f36611e30c8a"
+    }
+  ],
+  "wall": 13863.755053016997,
+  "peak_kb": 15452444
+}

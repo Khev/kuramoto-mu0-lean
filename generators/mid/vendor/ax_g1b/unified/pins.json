@@ -1,0 +1,98 @@
+{
+  "U1": {
+    "file": "ax_nearpert/frozen/U1/SHA256SUMS",
+    "sha256": "dd1f8849b3c1ec5e5c8e6cd13a1f7f89d0b9f867e3f23eb37d141f530a30560b"
+  },
+  "cover": {
+    "file": "ms_lit_judge/runs/cover_k30_400.json",
+    "sha256": "f8ceedc06ed58218cf56db3ab881421b191dbf372dcdcd79c2f539aaa4bb8b36"
+  },
+  "M1": {
+    "file": "ax_heavyW2/frozen/M1/SHA256SUMS",
+    "sha256": "74eb9ddd8e8416d670e5ab76b93fc551309088589442c459a8682e8ea57af1c9"
+  },
+  "E3": {
+    "file": "ax_nearpert/frozen/E3/SHA256SUMS",
+    "sha256": "6ec51d001298dc0fb63273a4fca12b1b71026ec34793ef4187302312f82e2606"
+  },
+  "W5": {
+    "file": "ax_nearpert/frozen/W5/SHA256SUMS",
+    "sha256": "fb5a7ecd8854a6a3dfaf5e2c1855d8ad4ade326e0ce3e5bb6258be7c7c638e23"
+  },
+  "W6": {
+    "file": "ax_nearpert/frozen/W6/SHA256SUMS",
+    "sha256": "9065f8550fe83b8724d879835d21786310db4dd0915c0b578659bdb9a212a8c2"
+  },
+  "W8": {
+    "file": "ax_nearpert/frozen/W8/SHA256SUMS",
+    "sha256": "9c80a41ef16144d94aed96a2bb367d70d30c51bc2c56c272db815ff844df608f"
+  },
+  "W9": {
+    "file": "ax_nearpert/frozen/W9/SHA256SUMS",
+    "sha256": "f6f97eae9ec4833bf066e3db5b8a9b5ecf2a6b52bbbce1ef5fb2dcfa0f1aa2d3"
+  },
+  "W11": {
+    "file": "ax_nearpert/frozen/W11/SHA256SUMS",
+    "sha256": "6eedc81dab88f29a3e3b08c253f0d3b48c769638ca001b6e1a1abd45c4657899"
+  },
+  "L31": {
+    "file": "ax_g1b/frozen/L31/SHA256SUMS",
+    "sha256": "679aadd9725777ae2f6df7607aaba596ca4870a8904a86cd74f1aff31a63fa9d"
+  },
+  "L38": {
+    "file": "ax_g1b/frozen/L38/SHA256SUMS",
+    "sha256": "f7ed80192439c3532e995a53d691831d6faf9b9a61722a24ab4758f3dcb298b9"
+  },
+  "L50": {
+    "file": "ax_g1b/frozen/L50/SHA256SUMS",
+    "sha256": "cfb1f82ad047328123ebbf02d1814570172265f0a160e4f8630bbff0366200ff"
+  },
+  "L75": {
+    "file": "ax_g1b/frozen/L75/SHA256SUMS",
+    "sha256": "95d47617983cd43e2f26f2552244926e4fff31af2ca5c5d60a4d0aebd615a14e"
+  },
+  "M6": {
+    "file": "ax_heavyW2/frozen/M6/SHA256SUMS",
+    "sha256": "636fdf6ab140d9486b783d6b043723be05da9db1bafb7623eaafe62253823808"
+  },
+  "H25": {
+    "file": "ax_fableA/r3/H25/SHA256SUMS",
+    "sha256": "af2f321652290c248a523b129f608e9dac53c392e73452c53c8dcf50fd3b4253"
+  },
+  "H106": {
+    "file": "ax_fableA/r3/H106/SHA256SUMS",
+    "sha256": "31c28cf7e032539e90aeb6bb25c2d43b23d2641a39e62e261f7c237ae756df30"
+  },
+  "H31": {
+    "file": "ax_fableA/r3/H31/SHA256SUMS",
+    "sha256": "de284173bf7aca8b272e2137df604b0808fde01e293778c77974d6f289302f3a"
+  },
+  "H38": {
+    "file": "ax_fableA/r3/H38/SHA256SUMS",
+    "sha256": "29ac67b5afbab4c40e2873731daea1911b660b5093a3ee3164793947b2c27cce"
+  },
+  "CAPS": {
+    "file": "ax_fableA/r3/CAPS/SHA256SUMS",
+    "sha256": "d561b72dfe35e4d8a1b3a23640c4e2a6b8c41c6e3c42148d5c16b810029a87ef"
+  },
+  "W14": {
+    "file": "ax_nearpert/frozen/W14/SHA256SUMS",
+    "sha256": "b8e15966315578daf97f968e86fb38810635ee30c2a9a8295c63e3d5c2862d99"
+  },
+  "U106": {
+    "file": "ax_fableA/r5/U106/SHA256SUMS",
+    "sha256": "06900ed3b21567fc029838c071ee3dfe0dc918a5c773c396835db3fe02b8b1c6"
+  },
+  "WIDTH": {
+    "file": "ax_fableA/WIDTH.md",
+    "sha256": "72b75a3411f814e5b4a93a4b61e00663cd467eccad791a4ec5c377fde1424dfe"
+  },
+  "width_check": {
+    "file": "ax_fableA/mass_bounds.py",
+    "sha256": "baa98b26ae22ea005ffaa214d0f3df1b164a53de0b29dc910b2ef41eac50d9c9"
+  },
+  "freeze2": {
+    "file": "ax_fableA/freeze2/SHA256SUMS",
+    "sha256": "d799f8fd4bb76a6a4bfd99a81b517edef7da41e90a7de4f7f5c54ad5c96ccf6f"
+  }
+}

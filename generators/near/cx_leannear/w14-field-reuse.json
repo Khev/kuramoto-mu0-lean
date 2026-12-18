@@ -1,0 +1,132 @@
+[
+ {
+  "index": 12,
+  "from_module": "Kuramoto.Middle.W8Bases.B14",
+  "payload_sha256": "fa213ea19e80b807957e4335d77f5ac7b0a4d388804adfdc00b361ab8318ccd0"
+ },
+ {
+  "index": 13,
+  "from_module": "Kuramoto.Middle.W8Bases.B15",
+  "payload_sha256": "8edd4bfefd46ed94142db9183d922a85fa274a0a8a4b056ffa4e5349723a36ce"
+ },
+ {
+  "index": 14,
+  "from_module": "Kuramoto.Middle.SignedBases.B18",
+  "payload_sha256": "a1d734433bd66cb7601df57c0276d5a838b3f4cf6bc3be438efd86d9c37c8424"
+ },
+ {
+  "index": 15,
+  "from_module": "Kuramoto.Middle.W6Bases.B16",
+  "payload_sha256": "24a59683edf887cf414eeb93ba1840894d8ff8dce753d19ee329d062c3abdf09"
+ },
+ {
+  "index": 16,
+  "from_module": "Kuramoto.Middle.SignedBases.B19",
+  "payload_sha256": "9c02fc02dd2d7d4a5f280cdb715380a35197fefd29d33079e942311199931544"
+ },
+ {
+  "index": 17,
+  "from_module": "Kuramoto.Middle.W8Bases.B18",
+  "payload_sha256": "d7d1c8be071eaaa3344a5634b7564e1b3709216cb98e77ea3e7f99ebb050de13"
+ },
+ {
+  "index": 1,
+  "from_module": "Kuramoto.Middle.W8Bases.B2",
+  "payload_sha256": "ac9b7325473ceee4b41c7c36dd0fa37ddc0144c870d23e87a6658999576df65f"
+ },
+ {
+  "index": 24,
+  "from_module": "Kuramoto.Middle.SignedBases.B5",
+  "payload_sha256": "dbcf49b11f8eb05331dda572c8c45fa8852b0c11e1be73992db49966c1cc9e5c"
+ },
+ {
+  "index": 25,
+  "from_module": "Kuramoto.Middle.W8Bases.B20",
+  "payload_sha256": "7e39fe14ff984020fe919f7b1117b29b18b9b61242ebec6900759a83524a443f"
+ },
+ {
+  "index": 26,
+  "from_module": "Kuramoto.Middle.SignedBases.B22",
+  "payload_sha256": "0d63a7d782846b0883d2d711db265e3a8b39a4b16fcaa67c8163f4a4acb74943"
+ },
+ {
+  "index": 27,
+  "from_module": "Kuramoto.Middle.W8Bases.B25",
+  "payload_sha256": "f92f2438a13c1249effba8005700bf8ea0351af6cf674e01f755a31f7937a5dd"
+ },
+ {
+  "index": 35,
+  "from_module": "Kuramoto.Middle.SignedBases.B7",
+  "payload_sha256": "524d34c73e1730107315d021cf34afccbf03034294efe837adeae350ff748e58"
+ },
+ {
+  "index": 37,
+  "from_module": "Kuramoto.Middle.SignedBases.B11",
+  "payload_sha256": "605154cf5d7333c0b85692c671d640d2829c82abd1be73ce64e0e0aab7e5e07f"
+ },
+ {
+  "index": 38,
+  "from_module": "Kuramoto.Middle.SignedBases.B20",
+  "payload_sha256": "8855fa6be2b7a15be4a966d603dea810f987ea1c5ea1db2daa0380462e58d644"
+ },
+ {
+  "index": 39,
+  "from_module": "Kuramoto.Middle.SignedBases.B9",
+  "payload_sha256": "cbf5a308d7537ea9f94771d02fcd5c7cce33b994367b5e52754e64fc2d2e5f9d"
+ },
+ {
+  "index": 3,
+  "from_module": "Kuramoto.Middle.W8Bases.B6",
+  "payload_sha256": "5f1291a08b6bb15ca7c9b6792cc7d89f05963f5bb056def55899e12e4772ff1e"
+ },
+ {
+  "index": 42,
+  "from_module": "Kuramoto.Middle.W8Bases.B1",
+  "payload_sha256": "5005d96b67118ebdc3df4cf912ceb7c87cb54b35b536abfa5eb3e731c42c27b5"
+ },
+ {
+  "index": 43,
+  "from_module": "Kuramoto.Middle.SignedBases.B7",
+  "payload_sha256": "524d34c73e1730107315d021cf34afccbf03034294efe837adeae350ff748e58"
+ },
+ {
+  "index": 44,
+  "from_module": "Kuramoto.Middle.SignedBases.B11",
+  "payload_sha256": "605154cf5d7333c0b85692c671d640d2829c82abd1be73ce64e0e0aab7e5e07f"
+ },
+ {
+  "index": 45,
+  "from_module": "Kuramoto.Middle.W8Bases.B12",
+  "payload_sha256": "b62a3e5e4af462222475dd8ed64f8c5e9fac5324dff351ef70148bd3fe33dba3"
+ },
+ {
+  "index": 46,
+  "from_module": "Kuramoto.Middle.SignedBases.B20",
+  "payload_sha256": "8855fa6be2b7a15be4a966d603dea810f987ea1c5ea1db2daa0380462e58d644"
+ },
+ {
+  "index": 47,
+  "from_module": "Kuramoto.Middle.SignedBases.B21",
+  "payload_sha256": "ff0809d9ed1104e74e7d8fb17867e977bfeda9c2bee988e5b8228ea372742433"
+ },
+ {
+  "index": 48,
+  "from_module": "Kuramoto.Middle.SignedBases.B24",
+  "payload_sha256": "2470c32b91260b8f3c550b921cb7a715057fb3f6acafbd23cc8afcc064098505"
+ },
+ {
+  "index": 5,
+  "from_module": "Kuramoto.Middle.SignedBases.B12",
+  "payload_sha256": "c0232d428b9aef40e2d8b3d84f14345ce25d7a197d59d8db18b92c66c4ab8c9c"
+ },
+ {
+  "index": 6,
+  "from_module": "Kuramoto.Middle.W8Bases.B11",
+  "payload_sha256": "3bad437a1c454f1422696f32111809279bdc52f1a588662d5fed2c4226088ec2"
+ },
+ {
+  "index": 9,
+  "from_module": "Kuramoto.Middle.SignedBases.B26",
+  "payload_sha256": "1627cd069ab6396307681f01b8e6b0e7ba8b157701b96c616f2899a6d6575fe4"
+ }
+]

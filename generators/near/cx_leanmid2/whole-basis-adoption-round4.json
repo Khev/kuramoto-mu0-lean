@@ -1,0 +1,32 @@
+{
+  "status": 0,
+  "adopt": false,
+  "baseline_cpu": 381.271565,
+  "cached_cpu": 346.5965259999999,
+  "timings": [
+    {
+      "module": "M6WholeBasisBaseline17",
+      "status": 0,
+      "wall": 381.7802206830238,
+      "cpu": 381.271565,
+      "peak_kb": 11951748
+    },
+    {
+      "module": "M6WholeBasisCached17",
+      "status": 0,
+      "wall": 351.70449149794877,
+      "cpu": 346.5965259999999,
+      "peak_kb": 12379576
+    }
+  ],
+  "inputs": {
+    "lean/Kuramoto/Middle/FastLowBasis.lean": "b57dd9a42133db90aa3260857e26196797a1b11bdec6443ea2fd60a6872142e2",
+    "lean/Kuramoto/Middle/CachedLowScalar.lean": "9893aa05b07886331c45e0896665eaf4ecb5db79df46601481c11729bb0b4020",
+    "patch_fast_low_basis_round4.py": "1704a29c5b6189febdb80ddec4f3e6116080c263e14ceb736afa81e25e878560",
+    "lean/Kuramoto/Middle/M6LowCore2/MergedC17.lean": "1359cc7227064952acd32b5c684309904e8e5b30c28785886ee7639aaf492104"
+  },
+  "actual_data_declarations": 1444,
+  "axiom_heads": 4,
+  "official_replays": 3,
+  "wall": 855.8742644850281
+}

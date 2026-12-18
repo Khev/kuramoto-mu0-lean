@@ -1,0 +1,262 @@
+[
+  {
+    "index": 0,
+    "key": "W8",
+    "name": "df",
+    "beta": 24,
+    "beta_leaves": 48,
+    "pairs": 300,
+    "pair_leaves": 854,
+    "patches": 24
+  },
+  {
+    "index": 1,
+    "key": "W8",
+    "name": "dg",
+    "beta": 24,
+    "beta_leaves": 48,
+    "pairs": 300,
+    "pair_leaves": 782,
+    "patches": 24
+  },
+  {
+    "index": 2,
+    "key": "W8",
+    "name": "di",
+    "beta": 24,
+    "beta_leaves": 36,
+    "pairs": 300,
+    "pair_leaves": 751,
+    "patches": 24
+  },
+  {
+    "index": 3,
+    "key": "W8",
+    "name": "f2",
+    "beta": 32,
+    "beta_leaves": 54,
+    "pairs": 528,
+    "pair_leaves": 1376,
+    "patches": 32
+  },
+  {
+    "index": 4,
+    "key": "W8",
+    "name": "g2",
+    "beta": 32,
+    "beta_leaves": 46,
+    "pairs": 528,
+    "pair_leaves": 1864,
+    "patches": 32
+  },
+  {
+    "index": 5,
+    "key": "W8",
+    "name": "g3",
+    "beta": 32,
+    "beta_leaves": 44,
+    "pairs": 528,
+    "pair_leaves": 1242,
+    "patches": 32
+  },
+  {
+    "index": 6,
+    "key": "W8",
+    "name": "g4",
+    "beta": 32,
+    "beta_leaves": 42,
+    "pairs": 528,
+    "pair_leaves": 1069,
+    "patches": 32
+  },
+  {
+    "index": 7,
+    "key": "W8",
+    "name": "ic",
+    "beta": 24,
+    "beta_leaves": 30,
+    "pairs": 300,
+    "pair_leaves": 337,
+    "patches": 24
+  },
+  {
+    "index": 8,
+    "key": "W8",
+    "name": "lib/v56",
+    "beta": 24,
+    "beta_leaves": 44,
+    "pairs": 300,
+    "pair_leaves": 933,
+    "patches": 24
+  },
+  {
+    "index": 9,
+    "key": "W8",
+    "name": "mx4",
+    "beta": 32,
+    "beta_leaves": 44,
+    "pairs": 528,
+    "pair_leaves": 1741,
+    "patches": 32
+  },
+  {
+    "index": 10,
+    "key": "W8",
+    "name": "mx5",
+    "beta": 32,
+    "beta_leaves": 54,
+    "pairs": 528,
+    "pair_leaves": 1249,
+    "patches": 32
+  },
+  {
+    "index": 11,
+    "key": "W8",
+    "name": "mx6",
+    "beta": 32,
+    "beta_leaves": 52,
+    "pairs": 528,
+    "pair_leaves": 1099,
+    "patches": 32
+  },
+  {
+    "index": 12,
+    "key": "W8",
+    "name": "oa",
+    "beta": 32,
+    "beta_leaves": 52,
+    "pairs": 528,
+    "pair_leaves": 1075,
+    "patches": 32
+  },
+  {
+    "index": 13,
+    "key": "W8",
+    "name": "ob",
+    "beta": 24,
+    "beta_leaves": 37,
+    "pairs": 300,
+    "pair_leaves": 659,
+    "patches": 24
+  },
+  {
+    "index": 14,
+    "key": "W8",
+    "name": "td",
+    "beta": 24,
+    "beta_leaves": 38,
+    "pairs": 300,
+    "pair_leaves": 696,
+    "patches": 24
+  },
+  {
+    "index": 15,
+    "key": "W8",
+    "name": "te",
+    "beta": 24,
+    "beta_leaves": 45,
+    "pairs": 300,
+    "pair_leaves": 965,
+    "patches": 24
+  },
+  {
+    "index": 16,
+    "key": "W8",
+    "name": "tf",
+    "beta": 24,
+    "beta_leaves": 42,
+    "pairs": 300,
+    "pair_leaves": 1096,
+    "patches": 24
+  },
+  {
+    "index": 17,
+    "key": "W8",
+    "name": "tk",
+    "beta": 24,
+    "beta_leaves": 36,
+    "pairs": 300,
+    "pair_leaves": 1117,
+    "patches": 24
+  },
+  {
+    "index": 18,
+    "key": "W8",
+    "name": "tl",
+    "beta": 24,
+    "beta_leaves": 43,
+    "pairs": 300,
+    "pair_leaves": 989,
+    "patches": 24
+  },
+  {
+    "index": 19,
+    "key": "W8",
+    "name": "tm",
+    "beta": 24,
+    "beta_leaves": 49,
+    "pairs": 300,
+    "pair_leaves": 2000,
+    "patches": 24
+  },
+  {
+    "index": 20,
+    "key": "W8",
+    "name": "tn",
+    "beta": 24,
+    "beta_leaves": 39,
+    "pairs": 300,
+    "pair_leaves": 1066,
+    "patches": 24
+  },
+  {
+    "index": 21,
+    "key": "W8",
+    "name": "tp",
+    "beta": 24,
+    "beta_leaves": 35,
+    "pairs": 300,
+    "pair_leaves": 781,
+    "patches": 24
+  },
+  {
+    "index": 22,
+    "key": "W8",
+    "name": "tq",
+    "beta": 24,
+    "beta_leaves": 42,
+    "pairs": 300,
+    "pair_leaves": 679,
+    "patches": 24
+  },
+  {
+    "index": 23,
+    "key": "W8",
+    "name": "ve",
+    "beta": 24,
+    "beta_leaves": 24,
+    "pairs": 300,
+    "pair_leaves": 330,
+    "patches": 24
+  },
+  {
+    "index": 24,
+    "key": "W8",
+    "name": "wc",
+    "beta": 32,
+    "beta_leaves": 44,
+    "pairs": 528,
+    "pair_leaves": 1444,
+    "patches": 32
+  },
+  {
+    "index": 25,
+    "key": "W8",
+    "name": "wd",
+    "beta": 32,
+    "beta_leaves": 50,
+    "pairs": 528,
+    "pair_leaves": 979,
+    "patches": 32
+  }
+]

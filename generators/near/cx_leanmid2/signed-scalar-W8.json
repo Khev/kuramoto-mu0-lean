@@ -1,0 +1,192 @@
+[
+  {
+    "cell": 0,
+    "family": "t12",
+    "order": 0,
+    "path": "000",
+    "parts": 11,
+    "charts": 88,
+    "paired_tests": 2112,
+    "bytes": 179107
+  },
+  {
+    "cell": 1,
+    "family": "t12",
+    "order": 0,
+    "path": "001",
+    "parts": 12,
+    "charts": 96,
+    "paired_tests": 2304,
+    "bytes": 230086
+  },
+  {
+    "cell": 2,
+    "family": "t12",
+    "order": 0,
+    "path": "01",
+    "parts": 10,
+    "charts": 80,
+    "paired_tests": 1920,
+    "bytes": 181494
+  },
+  {
+    "cell": 3,
+    "family": "t12",
+    "order": 0,
+    "path": "120",
+    "parts": 10,
+    "charts": 80,
+    "paired_tests": 1920,
+    "bytes": 170528
+  },
+  {
+    "cell": 4,
+    "family": "t12",
+    "order": 0,
+    "path": "1212",
+    "parts": 9,
+    "charts": 72,
+    "paired_tests": 1728,
+    "bytes": 157026
+  },
+  {
+    "cell": 5,
+    "family": "t12",
+    "order": 0,
+    "path": "1210",
+    "parts": 8,
+    "charts": 64,
+    "paired_tests": 1536,
+    "bytes": 144067
+  },
+  {
+    "cell": 6,
+    "family": "t12",
+    "order": 0,
+    "path": "10",
+    "parts": 9,
+    "charts": 72,
+    "paired_tests": 1728,
+    "bytes": 163221
+  },
+  {
+    "cell": 7,
+    "family": "t12",
+    "order": 1,
+    "path": "000",
+    "parts": 14,
+    "charts": 112,
+    "paired_tests": 2688,
+    "bytes": 235076
+  },
+  {
+    "cell": 8,
+    "family": "t12",
+    "order": 1,
+    "path": "001",
+    "parts": 11,
+    "charts": 88,
+    "paired_tests": 2112,
+    "bytes": 174802
+  },
+  {
+    "cell": 9,
+    "family": "t12",
+    "order": 1,
+    "path": "01",
+    "parts": 10,
+    "charts": 80,
+    "paired_tests": 1920,
+    "bytes": 170474
+  },
+  {
+    "cell": 10,
+    "family": "t12",
+    "order": 1,
+    "path": "1220",
+    "parts": 10,
+    "charts": 80,
+    "paired_tests": 1920,
+    "bytes": 170247
+  },
+  {
+    "cell": 11,
+    "family": "t12",
+    "order": 1,
+    "path": "1221",
+    "parts": 6,
+    "charts": 48,
+    "paired_tests": 1152,
+    "bytes": 94469
+  },
+  {
+    "cell": 12,
+    "family": "t12",
+    "order": 1,
+    "path": "120",
+    "parts": 9,
+    "charts": 72,
+    "paired_tests": 1728,
+    "bytes": 162536
+  },
+  {
+    "cell": 13,
+    "family": "t12",
+    "order": 1,
+    "path": "10",
+    "parts": 10,
+    "charts": 80,
+    "paired_tests": 1920,
+    "bytes": 198061
+  },
+  {
+    "cell": 14,
+    "family": "t12",
+    "order": 2,
+    "path": "220",
+    "parts": 6,
+    "charts": 48,
+    "paired_tests": 1152,
+    "bytes": 112896
+  },
+  {
+    "cell": 15,
+    "family": "t12",
+    "order": 2,
+    "path": "2210",
+    "parts": 6,
+    "charts": 48,
+    "paired_tests": 1152,
+    "bytes": 116030
+  },
+  {
+    "cell": 16,
+    "family": "t12",
+    "order": 2,
+    "path": "2211",
+    "parts": 7,
+    "charts": 56,
+    "paired_tests": 1344,
+    "bytes": 124923
+  },
+  {
+    "cell": 17,
+    "family": "t12",
+    "order": 2,
+    "path": "20",
+    "parts": 6,
+    "charts": 48,
+    "paired_tests": 1152,
+    "bytes": 125488
+  },
+  {
+    "cell": 18,
+    "family": "t12",
+    "order": 2,
+    "path": "0",
+    "parts": 6,
+    "charts": 48,
+    "paired_tests": 1152,
+    "bytes": 112822
+  }
+]

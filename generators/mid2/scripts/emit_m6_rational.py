@@ -1,0 +1,53 @@
+"""Untrusted proposals using the partner's unchanged quartic/23-coordinate interface."""
+import sys,time,json
+sys.dont_write_bytecode=True
+sys.set_int_max_str_digits(0)
+from m6_rational_helpers import patch,rowstr,tree,univ,pairtree
+from scalar_inventory import *
+from collections import Counter
+out=Path('lean/Kuramoto/Middle/M6RationalBases')
+head='''namespace Kuramoto.Middle.M6RationalBases
+open Kuramoto.Near Kuramoto.Near.Tree ProductRows
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+'''
+def bases_for(key,names):
+ W=[w for *_,ws in target_prisms(key,names) for w in ws]
+ return sorted(basekeys(key,W))
+def emit(key,name,idx):
+ d=signed(key,name);P=[patch(d,i,s,j) for i in range(len(d.K)-1) for s in [1,-1] for j in range(4)]
+ n=len(P);st=time.monotonic();stats=Counter()
+ ns=f'namespace B{idx}\n';end=f'end B{idx}\nend Kuramoto.Middle.M6RationalBases\n'
+ text='import Kuramoto.Middle.RationalRaw\n'+head+ns
+ for i,p in enumerate(P):text+=f'def p{i} : Patch := ⟨{p.j},{p.lo},{p.hi},\n{rowstr(p.row)}⟩\n'
+ text+=f'def xs{n} : List Patch := []\n'
+ for i in reversed(range(n)):text+=f'def xs{i} : List Patch := p{i} :: xs{i+1}\n'
+ (out/f'B{idx}Data.lean').write_text(text+end)
+ parts=[]
+ for start in range(0,n,4):
+  pn=f'B{idx}C{start}';parts.append(pn)
+  text=f'import Kuramoto.Middle.M6RationalBases.B{idx}Data\n'+head+ns
+  for i in range(start,min(start+4,n)):
+   a=tree([univ(P[i].row[0])]);stats['beta']+=1;stats['beta_leaves']+=a.count('tip');ts=[]
+   for q in P[i:]:
+    t=pairtree(P[i],q);stats['pairs']+=1;stats['pair_leaves']+=t.count('tip');ts.append(t)
+   text+=f'def ts{i} : List Tree := [\n'+',\n'.join(ts)+']\n'
+   text+=f'theorem row{i} : (∃ t ts, test (fun x _ => bCheck 300 x p{i}) t = true ∧ RationalRaw.sweep 24 {P[0].N} p{i} (p{i}::xs{i+1}) ts = true) := by\n  refine ⟨{a},ts{i},?_,?_⟩ <;> decide +kernel\n'
+  (out/(pn+'.lean')).write_text(text+end)
+ text=''.join(f'import Kuramoto.Middle.M6RationalBases.{pn}\n' for pn in parts)+head+ns
+ text+=f'theorem verified : RationalRaw.Verified 24 {P[0].N} xs0 :=\n  '+''.join(f'⟨row{i},' for i in range(n))+'True.intro'+'⟩'*n+'\n'
+ text+=f'theorem prices : PolygonAssembly.PriceVerified xs0 {P[0].N} := verified.priceVerified (by decide)\n'
+ (out/f'B{idx}.lean').write_text(text+end)
+ stats.update(patches=n)
+ print('CERTIFIED proposed',idx,key,name,dict(stats),'NUMERICAL',time.monotonic()-st,flush=True)
+ return dict(index=idx,key=key,name=name,denominator=P[0].N,**stats)
+if __name__=='__main__':
+ out.mkdir(parents=True,exist_ok=True)
+ bases=[r['name'] for r in json.loads(Path('m6-inventory.json').read_text())['bases'] if r['kind']=='signed']
+ Path('m6-rational-index.json').write_text(json.dumps([dict(index=i,key='M6',name=f) for i,f in enumerate(bases)],indent=2)+'\n')
+ stats=[]
+ for i,f in enumerate(bases):
+  stats.append(emit('M6',f,i))
+  Path('m6-rational-stats.json').write_text(json.dumps(stats,indent=2)+'\n')
+ Path('lean/Kuramoto/Middle/M6RationalBank.lean').write_text(''.join(f'import Kuramoto.Middle.M6RationalBases.B{r["index"]}\n' for r in stats))
+ print('CERTIFIED proposed full exact raw bank',len(stats),flush=True)

@@ -1,0 +1,176 @@
+[
+  {
+    "cell": 0,
+    "sources": 152,
+    "layouts": 456,
+    "bytes": 504116
+  },
+  {
+    "cell": 1,
+    "sources": 112,
+    "layouts": 336,
+    "bytes": 333123
+  },
+  {
+    "cell": 2,
+    "sources": 112,
+    "layouts": 336,
+    "bytes": 335982
+  },
+  {
+    "cell": 3,
+    "sources": 120,
+    "layouts": 360,
+    "bytes": 448730
+  },
+  {
+    "cell": 4,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 327028
+  },
+  {
+    "cell": 5,
+    "sources": 88,
+    "layouts": 264,
+    "bytes": 235339
+  },
+  {
+    "cell": 6,
+    "sources": 112,
+    "layouts": 336,
+    "bytes": 382280
+  },
+  {
+    "cell": 7,
+    "sources": 72,
+    "layouts": 216,
+    "bytes": 183102
+  },
+  {
+    "cell": 8,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 348737
+  },
+  {
+    "cell": 9,
+    "sources": 120,
+    "layouts": 360,
+    "bytes": 423744
+  },
+  {
+    "cell": 10,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 337484
+  },
+  {
+    "cell": 11,
+    "sources": 88,
+    "layouts": 264,
+    "bytes": 275632
+  },
+  {
+    "cell": 12,
+    "sources": 72,
+    "layouts": 216,
+    "bytes": 208415
+  },
+  {
+    "cell": 13,
+    "sources": 72,
+    "layouts": 216,
+    "bytes": 193027
+  },
+  {
+    "cell": 14,
+    "sources": 96,
+    "layouts": 288,
+    "bytes": 331678
+  },
+  {
+    "cell": 15,
+    "sources": 112,
+    "layouts": 336,
+    "bytes": 390524
+  },
+  {
+    "cell": 16,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 321000
+  },
+  {
+    "cell": 17,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 296760
+  },
+  {
+    "cell": 18,
+    "sources": 72,
+    "layouts": 216,
+    "bytes": 167794
+  },
+  {
+    "cell": 19,
+    "sources": 104,
+    "layouts": 312,
+    "bytes": 321071
+  },
+  {
+    "cell": 20,
+    "sources": 56,
+    "layouts": 168,
+    "bytes": 154163
+  },
+  {
+    "cell": 21,
+    "sources": 88,
+    "layouts": 264,
+    "bytes": 306545
+  },
+  {
+    "cell": 22,
+    "sources": 64,
+    "layouts": 192,
+    "bytes": 170966
+  },
+  {
+    "cell": 23,
+    "sources": 48,
+    "layouts": 144,
+    "bytes": 166016
+  },
+  {
+    "cell": 24,
+    "sources": 88,
+    "layouts": 264,
+    "bytes": 325050
+  },
+  {
+    "cell": 25,
+    "sources": 136,
+    "layouts": 408,
+    "bytes": 470300
+  },
+  {
+    "cell": 26,
+    "sources": 64,
+    "layouts": 192,
+    "bytes": 230860
+  },
+  {
+    "cell": 27,
+    "sources": 80,
+    "layouts": 240,
+    "bytes": 268073
+  },
+  {
+    "cell": 28,
+    "sources": 48,
+    "layouts": 144,
+    "bytes": 170925
+  }
+]

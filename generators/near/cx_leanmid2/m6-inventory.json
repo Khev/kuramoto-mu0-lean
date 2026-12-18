@@ -1,0 +1,2637 @@
+{
+  "status": "CERTIFIED exact M6 inventory, not Lean exclusions",
+  "cells": 2835,
+  "bases": [
+    {
+      "name": "sig/p0bi",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0bj",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0bm",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0cj",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0lep4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mB25",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mh6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mmx4",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mob",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mtm",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mv56",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0mxx4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wg3",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wh4",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wj2",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wk2",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wk4",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wtp",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p0wwc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1bridge",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1bridge2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1dc",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1dd",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1dh",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1di",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1dj",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1g4",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1high",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1mx5",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1mx6",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1od",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1pX9",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1q10",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4D2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4D4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4D6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4D9",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4H7",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J7",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4J8",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4K1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4l",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4m",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nah3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nak4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nxd2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nxd3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nxf1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nxf2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4nxf3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4r",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4s",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4u",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4w",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1r4y",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1t5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1td",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1te",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1tf",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1tg",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1th",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1tk",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1tl",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1topF",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1u10",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1u90",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1vc",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1vd",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1wa2",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1wj3",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1wn3",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p1xx5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3dk",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3ew3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3ew4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3ic",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3sd4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3tn",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3to",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3tq",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3wd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xg1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xj2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xj4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xl1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xl2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xl3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p3xm1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p4m6b",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p4m6d",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p4m6f",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p4m6g",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p4m6i",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5db",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5dc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5dd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5de",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5fa",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5fb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ga",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5gb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5gd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ha",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5hb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5hc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5hd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ia",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ib",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5jc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5jd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ka",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5kb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5kc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5lhK25",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ma",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5mb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5mc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5md",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5mvX7",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 2,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5na",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5nb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5nc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5nd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5oa",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ob",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5oc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5od",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5pa",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5pb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5qb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5qd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5ra",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5rc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5sc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5sd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5tb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5td",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5te",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5uc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5wn4",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p5wt7f",
+      "kind": "signed",
+      "knots": 6,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6ub",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6uc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6ud",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6ue",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6uf",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6va",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6ve",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vf",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vg",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vh",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vi",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vj",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vk",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vl",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vm",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vn",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vo",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6vp",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wa",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6we",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wf",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wg",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wh",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 4,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wi",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wj",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wk",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wl",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wm",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wn",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wo",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wp",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wq",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6wr",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6xg",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6xh",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6xk",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6yb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6yc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6yd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6zb",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6zc",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/p6zd",
+      "kind": "signed",
+      "knots": 5,
+      "cv": 3,
+      "cs": 2,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qd",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qe",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qg",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qh",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qi",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qj",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/ql",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qm",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qn",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qo",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qp",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qr",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qs",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qta",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qtb",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qtc",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qtd",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qu6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv4",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 3,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qv6",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qw1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qw2",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qx1",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qx3",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "sig/qx5",
+      "kind": "signed",
+      "knots": 4,
+      "cv": 4,
+      "cs": 3,
+      "fee": "0",
+      "omega": "0",
+      "inc": null
+    },
+    {
+      "name": "test/e2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "1053079521622277/1000000000000000000000000",
+      "omega": "0",
+      "inc": 4
+    },
+    {
+      "name": "test/e4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "1675810311610711/20000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/i4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "7301678193947393/1000000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/j2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "2618534183872603/10000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/j3",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "4139488564636803/5000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/j4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "1453353174816373/250000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/k3",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "9156735296897461/500000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0i2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "2686548190008987/1250000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0k1",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "1694962313242321/10000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0k2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "6190521372979403/100000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0s5",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "7106862320057823/2500000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0v4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "24804170729482067/100000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p0z5",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "1355246149165383/500000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/p1Ji1",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "127014666010567/25000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/r4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "198754763703241/200000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/s7",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "5401868906320841/25000000000000000000000000",
+      "omega": "0",
+      "inc": 4
+    },
+    {
+      "name": "test/t2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "0",
+      "omega": "1/100",
+      "inc": 4
+    },
+    {
+      "name": "test/t4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "0",
+      "omega": "3/250",
+      "inc": 4
+    },
+    {
+      "name": "test/t6",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "0",
+      "omega": "1/40",
+      "inc": 4
+    },
+    {
+      "name": "test/v10",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "2800355550955819/10000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/v5",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "6474457121190137/20000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/v6",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "6431243472229713/20000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/v9",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "2596258890902241/10000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/y6",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "20952351272421083/100000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/y7",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "812749326536239/5000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/z1",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "2539955150169759/500000000000000000000000",
+      "omega": "0",
+      "inc": 4
+    },
+    {
+      "name": "test/z2",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "7491900093380611/2000000000000000000000000",
+      "omega": "0",
+      "inc": 4
+    },
+    {
+      "name": "test/z3",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "454980787212493/2000000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/z4",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "85478056632851/250000000000000",
+      "omega": "0",
+      "inc": 2
+    },
+    {
+      "name": "test/z6",
+      "kind": "hom",
+      "knots": 6,
+      "cv": null,
+      "cs": null,
+      "fee": "7331607306477491/10000000000000000000000000",
+      "omega": "0",
+      "inc": 2
+    }
+  ],
+  "wall": 0.32298849103972316
+}

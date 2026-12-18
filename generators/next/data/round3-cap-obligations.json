@@ -1,0 +1,642 @@
+{
+  "label": "CERTIFIED",
+  "scope": "record metadata/union maxima only; not projection arithmetic or physical validity",
+  "bands": [
+    {
+      "name": "historical30",
+      "band": [
+        "3/10",
+        "42/125"
+      ],
+      "leaves": 6,
+      "parent_caps": [
+        [
+          "0",
+          "15113/1000000"
+        ],
+        [
+          "0",
+          "195569/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/3_10_42_125/record.json",
+          "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+          "band": [
+            "3/10",
+            "42/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "15113/1000000"
+            ],
+            [
+              "0",
+              "195569/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band6_sparsecover",
+      "band": [
+        "42/125",
+        "46/125"
+      ],
+      "leaves": 5,
+      "parent_caps": [
+        [
+          "0",
+          "16549/1000000"
+        ],
+        [
+          "0",
+          "2471/12500"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/42_125_46_125/record.json",
+          "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+          "band": [
+            "42/125",
+            "46/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "16549/1000000"
+            ],
+            [
+              "0",
+              "2471/12500"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band7_sparsecover",
+      "band": [
+        "46/125",
+        "2/5"
+      ],
+      "leaves": 7,
+      "parent_caps": [
+        [
+          "0",
+          "1801/100000"
+        ],
+        [
+          "0",
+          "39961/200000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/46_125_2_5/record.json",
+          "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+          "band": [
+            "46/125",
+            "2/5"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "1801/100000"
+            ],
+            [
+              "0",
+              "39961/200000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band8_sparsecover",
+      "band": [
+        "2/5",
+        "56/125"
+      ],
+      "leaves": 7,
+      "parent_caps": [
+        [
+          "0",
+          "127/6250"
+        ],
+        [
+          "0",
+          "40657/200000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/2_5_56_125/record.json",
+          "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+          "band": [
+            "2/5",
+            "56/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "127/6250"
+            ],
+            [
+              "0",
+              "40657/200000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band9_sparsecover",
+      "band": [
+        "56/125",
+        "1/2"
+      ],
+      "leaves": 7,
+      "parent_caps": [
+        [
+          "0",
+          "22361/1000000"
+        ],
+        [
+          "0",
+          "206041/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/56_125_1_2/record.json",
+          "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+          "band": [
+            "56/125",
+            "1/2"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "22361/1000000"
+            ],
+            [
+              "0",
+              "206041/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "merge_50_60_sparse",
+      "band": [
+        "1/2",
+        "3/5"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "25261/1000000"
+        ],
+        [
+          "0",
+          "209189/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/1_2_14_25/record.json",
+          "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+          "band": [
+            "1/2",
+            "14/25"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "609/25000"
+            ],
+            [
+              "0",
+              "52147/250000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/14_25_3_5/record.json",
+          "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+          "band": [
+            "14/25",
+            "3/5"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "25261/1000000"
+            ],
+            [
+              "0",
+              "209189/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 12,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "merge_60_70_sparse",
+      "band": [
+        "3/5",
+        "7/10"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "13661/500000"
+        ],
+        [
+          "0",
+          "10577/50000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/3_5_84_125/record.json",
+          "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+          "band": [
+            "3/5",
+            "84/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "27081/1000000"
+            ],
+            [
+              "0",
+              "10577/50000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/84_125_7_10/record.json",
+          "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+          "band": [
+            "84/125",
+            "7/10"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "13661/500000"
+            ],
+            [
+              "0",
+              "210773/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 12,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "merge_70_80_sparse",
+      "band": [
+        "7/10",
+        "4/5"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "28823/1000000"
+        ],
+        [
+          "0",
+          "212749/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/7_10_98_125/record.json",
+          "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+          "band": [
+            "7/10",
+            "98/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "28823/1000000"
+            ],
+            [
+              "0",
+              "212749/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/98_125_4_5/record.json",
+          "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+          "band": [
+            "98/125",
+            "4/5"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "14333/500000"
+            ],
+            [
+              "0",
+              "210651/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 12,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "merge_80_90_sparse",
+      "band": [
+        "4/5",
+        "9/10"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "29303/1000000"
+        ],
+        [
+          "0",
+          "21217/100000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/4_5_112_125/record.json",
+          "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+          "band": [
+            "4/5",
+            "112/125"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "29303/1000000"
+            ],
+            [
+              "0",
+              "21217/100000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/112_125_9_10/record.json",
+          "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+          "band": [
+            "112/125",
+            "9/10"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "5799/200000"
+            ],
+            [
+              "0",
+              "1667/8000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 12,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band18_sparse",
+      "band": [
+        "9/10",
+        "93/100"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "29141/1000000"
+        ],
+        [
+          "0",
+          "209283/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/9_10_93_100/record.json",
+          "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+          "band": [
+            "9/10",
+            "93/100"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "29141/1000000"
+            ],
+            [
+              "0",
+              "209283/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "band19_sparsecover",
+      "band": [
+        "93/100",
+        "24/25"
+      ],
+      "leaves": 4,
+      "parent_caps": [
+        [
+          "0",
+          "29069/1000000"
+        ],
+        [
+          "0",
+          "208317/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/93_100_24_25/record.json",
+          "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+          "band": [
+            "93/100",
+            "24/25"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "29069/1000000"
+            ],
+            [
+              "0",
+              "208317/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 6,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    },
+    {
+      "name": "merge_96_1_sparse",
+      "band": [
+        "24/25",
+        "1"
+      ],
+      "leaves": 1,
+      "parent_caps": [
+        [
+          "0",
+          "28961/1000000"
+        ],
+        [
+          "0",
+          "207051/1000000"
+        ]
+      ],
+      "component_chains": [
+        {
+          "record": "cx_farroot/caps/24_25_99_100/record.json",
+          "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+          "band": [
+            "24/25",
+            "99/100"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "28961/1000000"
+            ],
+            [
+              "0",
+              "207051/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/99_100_999_1000/record.json",
+          "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+          "band": [
+            "99/100",
+            "999/1000"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "14379/500000"
+            ],
+            [
+              "0",
+              "204869/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        },
+        {
+          "record": "cx_farroot/caps/999_1000_1/record.json",
+          "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+          "band": [
+            "999/1000",
+            "1"
+          ],
+          "steps": 6,
+          "final_caps": [
+            [
+              "0",
+              "28677/1000000"
+            ],
+            [
+              "0",
+              "203597/1000000"
+            ]
+          ],
+          "status": "OPEN: no Lean frozen ProjectionChain instance supplied"
+        }
+      ],
+      "projection_steps": 18,
+      "physical_leaf_instances": 0,
+      "assembled_lean_parent_programs": 0
+    }
+  ]
+}

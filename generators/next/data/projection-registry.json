@@ -1,0 +1,1410 @@
+{
+  "label": "CERTIFIED",
+  "scope": "archive metadata only; no physical acceptance",
+  "projections": {
+    "PB00C00S00": {
+      "id": "PB00C00S00",
+      "band": 0,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S00",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB00C00S01": {
+      "id": "PB00C00S01",
+      "band": 0,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S01",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB00C00S02": {
+      "id": "PB00C00S02",
+      "band": 0,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S02",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB00C00S03": {
+      "id": "PB00C00S03",
+      "band": 0,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S03",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB00C00S04": {
+      "id": "PB00C00S04",
+      "band": 0,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S04",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB00C00S05": {
+      "id": "PB00C00S05",
+      "band": 0,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/3_10_42_125/record.json",
+      "record_sha256": "089689b9857480e5443d509f2f9c76b270fc074bc008d04dac1af35b2edd374c",
+      "arithmetic": "HighFar.Caps.PB00C00S05",
+      "component_band": [
+        "3/10",
+        "42/125"
+      ]
+    },
+    "PB01C00S00": {
+      "id": "PB01C00S00",
+      "band": 1,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S00",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB01C00S01": {
+      "id": "PB01C00S01",
+      "band": 1,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S01",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB01C00S02": {
+      "id": "PB01C00S02",
+      "band": 1,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S02",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB01C00S03": {
+      "id": "PB01C00S03",
+      "band": 1,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S03",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB01C00S04": {
+      "id": "PB01C00S04",
+      "band": 1,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S04",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB01C00S05": {
+      "id": "PB01C00S05",
+      "band": 1,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/42_125_46_125/record.json",
+      "record_sha256": "3380c5244e4f8bc51ab8261b2e551f7ea9773eb07f252efe90819a15a82bf647",
+      "arithmetic": "HighFar.Caps.PB01C00S05",
+      "component_band": [
+        "42/125",
+        "46/125"
+      ]
+    },
+    "PB02C00S00": {
+      "id": "PB02C00S00",
+      "band": 2,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S00",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB02C00S01": {
+      "id": "PB02C00S01",
+      "band": 2,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S01",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB02C00S02": {
+      "id": "PB02C00S02",
+      "band": 2,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S02",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB02C00S03": {
+      "id": "PB02C00S03",
+      "band": 2,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S03",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB02C00S04": {
+      "id": "PB02C00S04",
+      "band": 2,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S04",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB02C00S05": {
+      "id": "PB02C00S05",
+      "band": 2,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/46_125_2_5/record.json",
+      "record_sha256": "cbb265d8d718160288248b64549a93134a08d56bd283b1481454cfe607220a2e",
+      "arithmetic": "HighFar.Caps.PB02C00S05",
+      "component_band": [
+        "46/125",
+        "2/5"
+      ]
+    },
+    "PB03C00S00": {
+      "id": "PB03C00S00",
+      "band": 3,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S00",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB03C00S01": {
+      "id": "PB03C00S01",
+      "band": 3,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S01",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB03C00S02": {
+      "id": "PB03C00S02",
+      "band": 3,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S02",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB03C00S03": {
+      "id": "PB03C00S03",
+      "band": 3,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S03",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB03C00S04": {
+      "id": "PB03C00S04",
+      "band": 3,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S04",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB03C00S05": {
+      "id": "PB03C00S05",
+      "band": 3,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/2_5_56_125/record.json",
+      "record_sha256": "f444f523499a4c9f22c3a4ef25d6471dfbcf7c997d2585f7043d54e1d5bfb261",
+      "arithmetic": "HighFar.Caps.PB03C00S05",
+      "component_band": [
+        "2/5",
+        "56/125"
+      ]
+    },
+    "PB04C00S00": {
+      "id": "PB04C00S00",
+      "band": 4,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S00",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB04C00S01": {
+      "id": "PB04C00S01",
+      "band": 4,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S01",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB04C00S02": {
+      "id": "PB04C00S02",
+      "band": 4,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S02",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB04C00S03": {
+      "id": "PB04C00S03",
+      "band": 4,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S03",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB04C00S04": {
+      "id": "PB04C00S04",
+      "band": 4,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S04",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB04C00S05": {
+      "id": "PB04C00S05",
+      "band": 4,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/56_125_1_2/record.json",
+      "record_sha256": "06ca918b57b1996727f16071bee713758e1ea290483ce65094e581558f846433",
+      "arithmetic": "HighFar.Caps.PB04C00S05",
+      "component_band": [
+        "56/125",
+        "1/2"
+      ]
+    },
+    "PB05C00S00": {
+      "id": "PB05C00S00",
+      "band": 5,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S00",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C00S01": {
+      "id": "PB05C00S01",
+      "band": 5,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S01",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C00S02": {
+      "id": "PB05C00S02",
+      "band": 5,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S02",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C00S03": {
+      "id": "PB05C00S03",
+      "band": 5,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S03",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C00S04": {
+      "id": "PB05C00S04",
+      "band": 5,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S04",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C00S05": {
+      "id": "PB05C00S05",
+      "band": 5,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/1_2_14_25/record.json",
+      "record_sha256": "d01947d813b2f3e187585b00181593ab92e3ba840243933dffb2ea62b15cf9a7",
+      "arithmetic": "HighFar.Caps.PB05C00S05",
+      "component_band": [
+        "1/2",
+        "14/25"
+      ]
+    },
+    "PB05C01S00": {
+      "id": "PB05C01S00",
+      "band": 5,
+      "component": 1,
+      "index": 0,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S00",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB05C01S01": {
+      "id": "PB05C01S01",
+      "band": 5,
+      "component": 1,
+      "index": 1,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S01",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB05C01S02": {
+      "id": "PB05C01S02",
+      "band": 5,
+      "component": 1,
+      "index": 2,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S02",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB05C01S03": {
+      "id": "PB05C01S03",
+      "band": 5,
+      "component": 1,
+      "index": 3,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S03",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB05C01S04": {
+      "id": "PB05C01S04",
+      "band": 5,
+      "component": 1,
+      "index": 4,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S04",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB05C01S05": {
+      "id": "PB05C01S05",
+      "band": 5,
+      "component": 1,
+      "index": 5,
+      "record": "cx_farroot/caps/14_25_3_5/record.json",
+      "record_sha256": "fbe56fbd547cc8b6144eb71d12fd770d625a53151785f745868917a6c5841497",
+      "arithmetic": "HighFar.Caps.PB05C01S05",
+      "component_band": [
+        "14/25",
+        "3/5"
+      ]
+    },
+    "PB06C00S00": {
+      "id": "PB06C00S00",
+      "band": 6,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S00",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C00S01": {
+      "id": "PB06C00S01",
+      "band": 6,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S01",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C00S02": {
+      "id": "PB06C00S02",
+      "band": 6,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S02",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C00S03": {
+      "id": "PB06C00S03",
+      "band": 6,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S03",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C00S04": {
+      "id": "PB06C00S04",
+      "band": 6,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S04",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C00S05": {
+      "id": "PB06C00S05",
+      "band": 6,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/3_5_84_125/record.json",
+      "record_sha256": "f129c2c321fabf1c0969825c8fa8e064d8d4bb74b194c92bf180db5629ac7f38",
+      "arithmetic": "HighFar.Caps.PB06C00S05",
+      "component_band": [
+        "3/5",
+        "84/125"
+      ]
+    },
+    "PB06C01S00": {
+      "id": "PB06C01S00",
+      "band": 6,
+      "component": 1,
+      "index": 0,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S00",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB06C01S01": {
+      "id": "PB06C01S01",
+      "band": 6,
+      "component": 1,
+      "index": 1,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S01",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB06C01S02": {
+      "id": "PB06C01S02",
+      "band": 6,
+      "component": 1,
+      "index": 2,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S02",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB06C01S03": {
+      "id": "PB06C01S03",
+      "band": 6,
+      "component": 1,
+      "index": 3,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S03",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB06C01S04": {
+      "id": "PB06C01S04",
+      "band": 6,
+      "component": 1,
+      "index": 4,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S04",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB06C01S05": {
+      "id": "PB06C01S05",
+      "band": 6,
+      "component": 1,
+      "index": 5,
+      "record": "cx_farroot/caps/84_125_7_10/record.json",
+      "record_sha256": "baed5b087edd3f86e7136ee80d17c1f9646a5b55890cfde2aa5b299097d49094",
+      "arithmetic": "HighFar.Caps.PB06C01S05",
+      "component_band": [
+        "84/125",
+        "7/10"
+      ]
+    },
+    "PB07C00S00": {
+      "id": "PB07C00S00",
+      "band": 7,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S00",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C00S01": {
+      "id": "PB07C00S01",
+      "band": 7,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S01",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C00S02": {
+      "id": "PB07C00S02",
+      "band": 7,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S02",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C00S03": {
+      "id": "PB07C00S03",
+      "band": 7,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S03",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C00S04": {
+      "id": "PB07C00S04",
+      "band": 7,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S04",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C00S05": {
+      "id": "PB07C00S05",
+      "band": 7,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/7_10_98_125/record.json",
+      "record_sha256": "864ec85545ee43d089a39d98b76a1659b349ecf181ec4792226ae37d1171bfb8",
+      "arithmetic": "HighFar.Caps.PB07C00S05",
+      "component_band": [
+        "7/10",
+        "98/125"
+      ]
+    },
+    "PB07C01S00": {
+      "id": "PB07C01S00",
+      "band": 7,
+      "component": 1,
+      "index": 0,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S00",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB07C01S01": {
+      "id": "PB07C01S01",
+      "band": 7,
+      "component": 1,
+      "index": 1,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S01",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB07C01S02": {
+      "id": "PB07C01S02",
+      "band": 7,
+      "component": 1,
+      "index": 2,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S02",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB07C01S03": {
+      "id": "PB07C01S03",
+      "band": 7,
+      "component": 1,
+      "index": 3,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S03",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB07C01S04": {
+      "id": "PB07C01S04",
+      "band": 7,
+      "component": 1,
+      "index": 4,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S04",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB07C01S05": {
+      "id": "PB07C01S05",
+      "band": 7,
+      "component": 1,
+      "index": 5,
+      "record": "cx_farroot/caps/98_125_4_5/record.json",
+      "record_sha256": "d21967e03d0e984a71c9ee9dad8e7419507ab7a3874f49ca18560948746c2e56",
+      "arithmetic": "HighFar.Caps.PB07C01S05",
+      "component_band": [
+        "98/125",
+        "4/5"
+      ]
+    },
+    "PB08C00S00": {
+      "id": "PB08C00S00",
+      "band": 8,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S00",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C00S01": {
+      "id": "PB08C00S01",
+      "band": 8,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S01",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C00S02": {
+      "id": "PB08C00S02",
+      "band": 8,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S02",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C00S03": {
+      "id": "PB08C00S03",
+      "band": 8,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S03",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C00S04": {
+      "id": "PB08C00S04",
+      "band": 8,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S04",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C00S05": {
+      "id": "PB08C00S05",
+      "band": 8,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/4_5_112_125/record.json",
+      "record_sha256": "0da62fe6cf2505be5478d5c0920f7a98b58d93d7b6e3d292e13bceeee75145f0",
+      "arithmetic": "HighFar.Caps.PB08C00S05",
+      "component_band": [
+        "4/5",
+        "112/125"
+      ]
+    },
+    "PB08C01S00": {
+      "id": "PB08C01S00",
+      "band": 8,
+      "component": 1,
+      "index": 0,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S00",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB08C01S01": {
+      "id": "PB08C01S01",
+      "band": 8,
+      "component": 1,
+      "index": 1,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S01",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB08C01S02": {
+      "id": "PB08C01S02",
+      "band": 8,
+      "component": 1,
+      "index": 2,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S02",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB08C01S03": {
+      "id": "PB08C01S03",
+      "band": 8,
+      "component": 1,
+      "index": 3,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S03",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB08C01S04": {
+      "id": "PB08C01S04",
+      "band": 8,
+      "component": 1,
+      "index": 4,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S04",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB08C01S05": {
+      "id": "PB08C01S05",
+      "band": 8,
+      "component": 1,
+      "index": 5,
+      "record": "cx_farroot/caps/112_125_9_10/record.json",
+      "record_sha256": "6efb1f24f25f1ac4fc955a32bede959976e48dc099585aab5bcef0053ed74efa",
+      "arithmetic": "HighFar.Caps.PB08C01S05",
+      "component_band": [
+        "112/125",
+        "9/10"
+      ]
+    },
+    "PB09C00S00": {
+      "id": "PB09C00S00",
+      "band": 9,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S00",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB09C00S01": {
+      "id": "PB09C00S01",
+      "band": 9,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S01",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB09C00S02": {
+      "id": "PB09C00S02",
+      "band": 9,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S02",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB09C00S03": {
+      "id": "PB09C00S03",
+      "band": 9,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S03",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB09C00S04": {
+      "id": "PB09C00S04",
+      "band": 9,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S04",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB09C00S05": {
+      "id": "PB09C00S05",
+      "band": 9,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/9_10_93_100/record.json",
+      "record_sha256": "76f14c525569d2a17b84c8fa98a73098a176eb4ba52b9b06b8eeeb1dc53cba2b",
+      "arithmetic": "HighFar.Caps.PB09C00S05",
+      "component_band": [
+        "9/10",
+        "93/100"
+      ]
+    },
+    "PB10C00S00": {
+      "id": "PB10C00S00",
+      "band": 10,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S00",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB10C00S01": {
+      "id": "PB10C00S01",
+      "band": 10,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S01",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB10C00S02": {
+      "id": "PB10C00S02",
+      "band": 10,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S02",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB10C00S03": {
+      "id": "PB10C00S03",
+      "band": 10,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S03",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB10C00S04": {
+      "id": "PB10C00S04",
+      "band": 10,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S04",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB10C00S05": {
+      "id": "PB10C00S05",
+      "band": 10,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/93_100_24_25/record.json",
+      "record_sha256": "85a1f4e00039082a072b2881579dcf066b718f70151e9a27bb58b56a73044a4e",
+      "arithmetic": "HighFar.Caps.PB10C00S05",
+      "component_band": [
+        "93/100",
+        "24/25"
+      ]
+    },
+    "PB11C00S00": {
+      "id": "PB11C00S00",
+      "band": 11,
+      "component": 0,
+      "index": 0,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S00",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C00S01": {
+      "id": "PB11C00S01",
+      "band": 11,
+      "component": 0,
+      "index": 1,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S01",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C00S02": {
+      "id": "PB11C00S02",
+      "band": 11,
+      "component": 0,
+      "index": 2,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S02",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C00S03": {
+      "id": "PB11C00S03",
+      "band": 11,
+      "component": 0,
+      "index": 3,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S03",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C00S04": {
+      "id": "PB11C00S04",
+      "band": 11,
+      "component": 0,
+      "index": 4,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S04",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C00S05": {
+      "id": "PB11C00S05",
+      "band": 11,
+      "component": 0,
+      "index": 5,
+      "record": "cx_farroot/caps/24_25_99_100/record.json",
+      "record_sha256": "cb4571e11c940e66826d860fd5199d18de11fc192f6304bb847233d924c19a06",
+      "arithmetic": "HighFar.Caps.PB11C00S05",
+      "component_band": [
+        "24/25",
+        "99/100"
+      ]
+    },
+    "PB11C01S00": {
+      "id": "PB11C01S00",
+      "band": 11,
+      "component": 1,
+      "index": 0,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S00",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C01S01": {
+      "id": "PB11C01S01",
+      "band": 11,
+      "component": 1,
+      "index": 1,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S01",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C01S02": {
+      "id": "PB11C01S02",
+      "band": 11,
+      "component": 1,
+      "index": 2,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S02",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C01S03": {
+      "id": "PB11C01S03",
+      "band": 11,
+      "component": 1,
+      "index": 3,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S03",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C01S04": {
+      "id": "PB11C01S04",
+      "band": 11,
+      "component": 1,
+      "index": 4,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S04",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C01S05": {
+      "id": "PB11C01S05",
+      "band": 11,
+      "component": 1,
+      "index": 5,
+      "record": "cx_farroot/caps/99_100_999_1000/record.json",
+      "record_sha256": "21a87385aa145f52dfc3e243c6aac9053fa24f40e633c2c33990220407b5727f",
+      "arithmetic": "HighFar.Caps.PB11C01S05",
+      "component_band": [
+        "99/100",
+        "999/1000"
+      ]
+    },
+    "PB11C02S00": {
+      "id": "PB11C02S00",
+      "band": 11,
+      "component": 2,
+      "index": 0,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S00",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    },
+    "PB11C02S01": {
+      "id": "PB11C02S01",
+      "band": 11,
+      "component": 2,
+      "index": 1,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S01",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    },
+    "PB11C02S02": {
+      "id": "PB11C02S02",
+      "band": 11,
+      "component": 2,
+      "index": 2,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S02",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    },
+    "PB11C02S03": {
+      "id": "PB11C02S03",
+      "band": 11,
+      "component": 2,
+      "index": 3,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S03",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    },
+    "PB11C02S04": {
+      "id": "PB11C02S04",
+      "band": 11,
+      "component": 2,
+      "index": 4,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S04",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    },
+    "PB11C02S05": {
+      "id": "PB11C02S05",
+      "band": 11,
+      "component": 2,
+      "index": 5,
+      "record": "cx_farroot/caps/999_1000_1/record.json",
+      "record_sha256": "36f144acfd0889c2eec97b7a0919dd5146dddfe89d328b49bb0403e9610d0d07",
+      "arithmetic": "HighFar.Caps.PB11C02S05",
+      "component_band": [
+        "999/1000",
+        "1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Python 3.10 (CPython 3.10.20) was used for generation and for the regeneration check.
+# Plain python3 (3.12) lacks gmpy2; the pure-Fraction scripts also run there, the exact_audit-based ones need gmpy2.
+gmpy2==2.3.0
+numpy==1.26.4

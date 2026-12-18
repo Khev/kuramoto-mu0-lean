@@ -1,0 +1,122 @@
+[
+  {
+    "name": "test/e2",
+    "alias": "F60"
+  },
+  {
+    "name": "test/e4",
+    "alias": "F61"
+  },
+  {
+    "name": "test/i4",
+    "alias": "F30"
+  },
+  {
+    "name": "test/j2",
+    "alias": "F62"
+  },
+  {
+    "name": "test/j3",
+    "alias": "F63"
+  },
+  {
+    "name": "test/j4",
+    "alias": "F64"
+  },
+  {
+    "name": "test/k3",
+    "alias": "F31"
+  },
+  {
+    "name": "test/p0i2",
+    "alias": "F79"
+  },
+  {
+    "name": "test/p0k1",
+    "alias": "F80"
+  },
+  {
+    "name": "test/p0k2",
+    "alias": "F81"
+  },
+  {
+    "name": "test/p0s5",
+    "alias": "F82"
+  },
+  {
+    "name": "test/p0v4",
+    "alias": "F85"
+  },
+  {
+    "name": "test/p0z5",
+    "alias": "F86"
+  },
+  {
+    "name": "test/p1Ji1",
+    "alias": "F123"
+  },
+  {
+    "name": "test/r4",
+    "alias": "F70"
+  },
+  {
+    "name": "test/s7",
+    "alias": "F71"
+  },
+  {
+    "name": "test/t2",
+    "alias": "F50"
+  },
+  {
+    "name": "test/t4",
+    "alias": "F51"
+  },
+  {
+    "name": "test/t6",
+    "alias": "F72"
+  },
+  {
+    "name": "test/v10",
+    "alias": "F52"
+  },
+  {
+    "name": "test/v5",
+    "alias": "F53"
+  },
+  {
+    "name": "test/v6",
+    "alias": "F73"
+  },
+  {
+    "name": "test/v9",
+    "alias": "F74"
+  },
+  {
+    "name": "test/y6",
+    "alias": "F75"
+  },
+  {
+    "name": "test/y7",
+    "alias": "F55"
+  },
+  {
+    "name": "test/z1",
+    "alias": "F76"
+  },
+  {
+    "name": "test/z2",
+    "alias": "F56"
+  },
+  {
+    "name": "test/z3",
+    "alias": "F57"
+  },
+  {
+    "name": "test/z4",
+    "alias": "F58"
+  },
+  {
+    "name": "test/z6",
+    "alias": "F59"
+  }
+]

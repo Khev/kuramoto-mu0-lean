@@ -1,0 +1,19 @@
+{
+  "label": "PROVED / CERTIFIED",
+  "scope": "accepted generic helper shared readonly; no production raw instance adoption",
+  "queue": "1212-132534-469",
+  "queue_receipt_sha256": "c64f63bb4642b437c3a1ab485cdc693b8d672537295346c6d838aac730714172",
+  "owner_audit_sha256": "5b6e009d8e6f8c36df8ee58787a60731e4761e12b117c8f2c3da059569ad7f21",
+  "links": [
+    {
+      "local": "lean/LeanFar/RawGramReuse.lean",
+      "source": "agents/cx_leanfar/next/lean/LeanFar/RawGramReuse.lean",
+      "sha256": "eebfc5e12cacb6b1f4c9242f56b9c13c05e24d56bdd2fd8f05fd39b228d0388c"
+    },
+    {
+      "local": "lean/.lake/build/lib/lean/LeanFar/RawGramReuse.olean",
+      "source": "agents/cx_leanfar/next/lean/.lake/build/lib/lean/LeanFar/RawGramReuse.olean",
+      "sha256": "d535607107f2cd51226e33283f7b5551ef43790e18dad8ca5b6e050367ee52e8"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Bd45 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 9/20,1/2 --box 1:0:1/50 --threads 4 --part 25000
+Bd50 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 2/5,9/20 --box 1:0:1/50 --threads 4 --part 25000
+Bd60 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 3/10,2/5 --box 1:0:1/50 --threads 4 --part 25000
+Bd784 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 13/100,27/125 --box 1:0:1/50 --threads 4 --part 25000
+Bd87 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 7/100,13/100 --box 1:0:1/50 --threads 4 --part 25000
+Bd93 --R 7 --K 7 --A 7 --Amin -2 --ct 4 --vw 7 --pgw 2 --win 9 --r4 1/25,7/100 --box 1:0:1/50 --threads 4 --part 25000
+LeafA --R 7 --K 7 --A 7 --Amin -2 --ct 5 --vw 7 --pgw 2 --win 9 --box 1:0:1/20
+LeafB --R 5 --K 5 --A 5 --ct 5 --vw 5 --pgw 4 --box 1:1/20:1
+LeafB2 --R 5 --K 5 --A 5 --ct 5 --vw 5 --pgw 4 --r4 0,4/5 --box 1:1/50:1
